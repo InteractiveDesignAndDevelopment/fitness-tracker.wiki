@@ -27,14 +27,6 @@
 |      | is_current  | int           | true        | 0                |
 |      | created_at  | datetime      | true        | getutcdate()     |
 
-## user_types
-
-| Type | Column Name | Data Type     | Allow Nulls | Default Value    |
-| ---- | ----------- | ------------- | ----------- | ---------------- |
-| PK   | id          | int           | false       | &lt;identity&gt; |
-|      | name        | nvarchar(255) | false       |                  |
-|      | created_at  | datetime      | true        | getutcdate()     |
-
 ## users
 
 | Type | Column Name  | Data Type     | Allow Nulls | Default Value    |
@@ -45,3 +37,11 @@
 |      | last_name    | nvarchar(255) | false       |                  |
 |      | email        | nvarchar(255) | false       |                  |
 |      | created_at   | datetime      | true        | getutcdate()     |
+
+## user_types
+
+| Type | Column Name | Data Type     | Allow Nulls | Default Value    |
+| ---- | ----------- | ------------- | ----------- | ---------------- |
+| PK   | id          | int           | false       | &lt;identity&gt; |
+|      | name        | nvarchar(255) | false       |                  |
+|      | created_at  | datetime      | true        | getutcdate()     |
