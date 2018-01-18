@@ -25,7 +25,8 @@
 | ---- | ----------- | ------------- | ----------- | ---------------- |
 | PK   | id          | int           | false       | &lt;identity&gt; |
 |      | name        | nvarchar(255) | false       |                  |
-|      | is_current  | int           | true        | 0                |
+|      | is_default  | int           | true        | 0                |
+|      | is_open     | int           | true        | 0                |
 |      | created_at  | datetime      | true        | getutcdate()     |
 
 ## users
