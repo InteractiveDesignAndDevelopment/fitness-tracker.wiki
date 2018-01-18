@@ -16,6 +16,7 @@
 | ---- | ----------- | ------------- | ----------- | ---------------- |
 | PK   | id          | int           | false       | &lt;identity&gt; |
 |      | name        | nvarchar(255) | false       |                  |
+|      | is_enabled  | int           | true        |                  |
 |      | created_at  | datetime      | true        | getutcdate()     |
 
 ## challenges
