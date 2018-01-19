@@ -5,6 +5,8 @@
 | Name        |
 | [Email]     |
 
+## Insert Query
+
 ```sql
 INSERT INTO [users]
      SELECT '1' AS user_type_id,
