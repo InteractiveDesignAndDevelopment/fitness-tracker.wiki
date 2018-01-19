@@ -19,5 +19,5 @@ INSERT INTO [users]
              users_2018.Email AS email,
              GETUTCDATE() AS created_at
         FROM users_2018
-	   WHERE LOWER(users_2018.Email) NOT IN (SELECT LOWER(email) FROM users)
+       WHERE LOWER(users_2018.Email) NOT IN (SELECT LOWER(email) FROM users)
 ```
