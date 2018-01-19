@@ -1,4 +1,4 @@
-## `users_2018`
+## `users_2018` Entity as Imported
 
 | Column Name |
 | ----------- |
