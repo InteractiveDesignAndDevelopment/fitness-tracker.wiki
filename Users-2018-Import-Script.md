@@ -10,7 +10,7 @@ INSERT INTO [users]
      SELECT '1' AS user_type_id,
                  LTRIM(RTRIM(IIF(0 < CHARINDEX(',', users_2018.Name), 
                  LEFT(users_2018.Name, CHARINDEX(',', users_2018.Name) - 1),
-		         RIGHT(users_2018.Name, CHARINDEX(' ', REVERSE(users_2018.Name)) - 1)
+                 RIGHT(users_2018.Name, CHARINDEX(' ', REVERSE(users_2018.Name)) - 1)
 	         ))) AS first_name,
              LTRIM(RTRIM(IIF(0 < CHARINDEX(',', users_2018.Name), 
                  RIGHT(users_2018.Name, CHARINDEX(',', REVERSE(users_2018.Name)) - 1),
